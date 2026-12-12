@@ -1,1 +1,70 @@
 :root{color-scheme:light;--navy:#0b2538;--teal:#08776e;--bg:#f3f7fa;--ink:#132b3c;--muted:#526777;--line:#d9e4ea}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:18px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Segoe UI',Arial,sans-serif}a{color:var(--teal)}button,input,select,textarea{font:inherit}button,a.primary,a.secondary{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #e2a124;outline-offset:3px}[hidden]{display:none!important}.wrap{max-width:1080px;margin:auto;padding:0 20px}.skip{position:absolute;left:-9999px}.skip:focus{left:10px;top:10px;z-index:10;background:white;padding:10px}header{background:#fff;border-bottom:1px solid var(--line)}.nav{display:flex;justify-content:space-between;align-items:center;gap:15px;min-height:78px}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy);font-weight:800;font-size:21px;line-height:1.15}.brand svg{width:44px;height:44px}.brand small{display:block;font-size:11px;letter-spacing:.06em;font-weight:600;color:var(--teal);margin-top:4px}nav{display:flex;gap:20px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--ink);font-weight:600;font-size:14px}.notice{padding:12px 16px;border:1px solid #d9b56e;background:#fff4d8;color:#6d4810;border-radius:10px;margin:22px 0 16px;font-weight:600;font-size:14px}.hero{background:var(--navy);color:white;border-radius:20px;padding:38px;display:flex;align-items:center;justify-content:space-between;gap:25px}.hero p:not(.eyebrow){color:#d5e8eb;max-width:550px;margin:10px 0 22px}.eyebrow{font-size:11px;font-weight:800;letter-spacing:.13em;margin:0 0 8px;color:#85e7d3}.teal{color:var(--teal)}h1,h2,h3{line-height:1.2;margin:0 0 12px}h1{font-size:clamp(30px,5vw,48px);letter-spacing:-.045em}h2{font-size:25px;letter-spacing:-.025em}h3{font-size:17px;margin-top:22px}.heroart{width:210px;flex-shrink:0}.primary,.secondary{display:inline-block;text-decoration:none;border-radius:9px;padding:10px 15px;border:1px solid transparent;font-weight:650;font-size:14px;min-height:44px;text-align:center}.primary{color:white;background:var(--teal)}.hero .primary{background:#85e7d3;color:#0b2538}.secondary{background:white;color:var(--ink);border-color:var(--line)}.hero .secondary{background:transparent;color:white;border-color:#71919a;margin-left:6px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.stats article{display:flex;align-items:center;gap:14px;background:white;padding:18px;border:1px solid var(--line);border-radius:14px}.symbol{display:grid;place-items:center;width:44px;height:44px;flex-shrink:0;border-radius:12px;font-size:30px;font-weight:700}.water{background:#e1f1ff;color:#2263a0}.power{background:#fff0d3;color:#835a09}.done{background:#dff7ec;color:#19734f}.stats strong{display:block;font-size:28px;line-height:1.25}.stats small{font-size:11px;color:var(--muted);display:block}.muted,.fine{color:var(--muted);font-size:13px}.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;margin:16px 0}.sectionhead{display:flex;align-items:center;justify-content:space-between;gap:10px}.filters{display:grid;grid-template-columns:2fr 1fr 1fr auto;align-items:end;gap:10px;margin:16px 0}.reportfields{grid-template-columns:2fr 1fr 1fr}label{display:block;font-size:13px;font-weight:650}input,select,textarea{display:block;width:100%;min-width:0;margin-top:5px;padding:10px;border:1px solid #b8c9d3;border-radius:8px;background:white;color:var(--ink);min-height:44px}textarea{resize:vertical}form button{margin-top:14px}.records{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.incident{border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:9px;min-width:0}.incident p{margin:0;overflow-wrap:anywhere}.incident h3{margin:0;overflow-wrap:anywhere}.incident-top{display:flex;justify-content:space-between;align-items:start;gap:8px}.status{font-size:11px;font-weight:750;border-radius:99px;padding:4px 8px;background:#edf1f5;color:#415364;white-space:normal;text-align:center}.status.active{background:#fee7e7;color:#a12626}.status.restoring,.status.scheduled{background:#fff1d1;color:#77500c}.status.resolved{background:#dff7ec;color:#196244}.incident .secondary{margin-top:auto;align-self:start}.empty{grid-column:1/-1;padding:28px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:10px}.feedback{padding:12px;background:#e8f6ef;color:#175c42;border-radius:8px;margin-top:12px;overflow-wrap:anywhere}.links{display:flex;flex-wrap:wrap;gap:16px}footer{padding-top:14px!important;padding-bottom:28px!important;font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:10px}@media(max-width:700px){.wrap{padding:0 14px}.nav{flex-wrap:wrap;padding-top:12px;padding-bottom:12px}nav{gap:15px}.hero{padding:24px}.heroart{display:none}.stats{gap:7px}.stats article{padding:10px;display:block}.stats .symbol{width:33px;height:33px;font-size:22px;margin-bottom:6px}.stats strong{font-size:23px}.stats small{font-size:10px}.panel{padding:16px}.filters,.reportfields{grid-template-columns:1fr 1fr}.filters label:first-child{grid-column:1/-1}.records{grid-template-columns:1fr}footer{flex-direction:column}}@media(max-width:370px){.hero .secondary{margin:6px 0 0}.filters,.reportfields{grid-template-columns:1fr}.stats .muted{font-size:12px}}
+
+/* DataDelta Labs - Website Footer */
+
+.site-footer {
+  background: #0b2538;
+  color: #c1d4df;
+  text-align: center;
+  margin-top: 40px;
+  padding: 40px 20px;
+  display: block;
+}
+
+.footer-content {
+  display: block;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.site-footer h2 {
+  color: #ffffff;
+  font-size: 26px;
+  margin: 0 0 8px;
+}
+
+.site-footer p {
+  margin: 8px 0;
+}
+
+.footer-divider {
+  height: 1px;
+  background: #315364;
+  max-width: 600px;
+  margin: 24px auto;
+}
+
+.developer-label {
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: #c1d4df;
+}
+
+.site-footer .developer-name {
+  color: #79e4ce;
+  font-size: 28px;
+  font-weight: 800;
+  margin: 10px 0;
+  letter-spacing: 0.5px;
+}
+
+.developer-tagline {
+  color: #b2c7d4;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.footer-copyright {
+  color: #9cb3c1;
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .site-footer {
+    padding: 30px 15px;
+  }
+
+  .site-footer .developer-name {
+    font-size: 24px;
+  }
+}
